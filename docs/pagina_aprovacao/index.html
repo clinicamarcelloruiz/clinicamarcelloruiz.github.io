@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas da barriga | Dr. Marcello Ruiz, gastropediatra</title>
+<meta name="description" content="Gire o modelo do sistema digestivo de uma criança, toque em cada parte e entenda o que ela faz e o que costuma levar as famílias ao gastropediatra. Dr. Marcello Ruiz, Santos, São Paulo e telemedicina.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ECE6DC">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/giro/abertura-960.avif" type="image/avif" imagesrcset="assets/giro/abertura-640.avif 640w, assets/giro/abertura-960.avif 960w" imagesizes="(max-width: 767px) 80vw, 30vw" fetchpriority="high">
+<link rel="stylesheet" href="assets/atlas.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Dr. Marcello Ruiz, gastropediatra, início">
+    <span class="marca-nome">Dr. Marcello Ruiz</span>
+    <span class="marca-area">Gastropediatra</span>
+  </a>
+  <nav class="menu" aria-label="Principal">
+    <a href="#caminho">O caminho</a>
+    <a href="#medico">O médico</a>
+    <a href="#a-consulta">A consulta</a>
+    <a href="#onde">Onde atende</a>
+    <a class="botao botao-topo" data-whats="uma consulta" href="https://wa.me/5513996811279">Agendar</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="inicio" aria-labelledby="titulo">
+    <p class="palavra-fundo" aria-hidden="true"><span>Barriga</span></p>
+
+    <div class="hero-texto">
+      <p class="sobre"><span class="ponto-acento" aria-hidden="true"></span>Atlas da barriga infantil</p>
+      <h1 id="titulo">A barriga do seu filho, por <em class="serifa">dentro</em>.</h1>
+      <p class="lead">Gire o modelo e toque nos números para ver o que cada parte faz e o que costuma trazer as famílias ao consultório.</p>
+      <div class="acoes">
+        <a class="botao" data-whats="uma consulta" href="https://wa.me/5513996811279">Agendar consulta pelo WhatsApp <span class="seta" aria-hidden="true">→</span></a>
+      </div>
+      <div class="assinatura">
+        <img src="assets/medico/avatar-192.webp" width="96" height="96" alt="Dr. Marcello Ruiz" decoding="async">
+        <p><strong>Dr. Marcello Ruiz</strong>, gastropediatra<br>
+        <span>CRM 85878 · RQE 150713</span><br>
+        <span>Mestrado e Doutorado pela Unifesp · Santos, São Paulo e telemedicina</span></p>
+      </div>
+    </div>
+
+    <div class="palco" id="palco">
+      <figure class="atlas" id="atlas">
+        <div class="vitrine">
+          <picture>
+            <source type="image/avif" srcset="assets/giro/abertura-640.avif 640w, assets/giro/abertura-960.avif 960w" sizes="(max-width: 767px) 80vw, 30vw">
+            <img class="atlas-img" src="assets/giro/abertura-960.webp" srcset="assets/giro/abertura-640.webp 640w, assets/giro/abertura-960.webp 960w" sizes="(max-width: 767px) 80vw, 30vw" width="926" height="1603" fetchpriority="high" decoding="async" alt="Modelo anatômico do sistema digestivo de uma criança: esôfago, estômago, fígado com a vesícula, pâncreas, intestino delgado e intestino grosso.">
+          </picture>
+          <canvas class="atlas-giro" aria-hidden="true"></canvas>
+          <button class="ponto" type="button" data-parte="esofago" aria-controls="ficha-esofago" aria-pressed="false"><span class="ponto-num" aria-hidden="true">1</span><span class="ponto-nome">Esôfago</span></button>
+          <button class="ponto" type="button" data-parte="estomago" aria-controls="ficha-estomago" aria-pressed="false"><span class="ponto-num" aria-hidden="true">2</span><span class="ponto-nome">Estômago</span></button>
+          <button class="ponto" type="button" data-parte="figado" aria-controls="ficha-figado" aria-pressed="false"><span class="ponto-num" aria-hidden="true">3</span><span class="ponto-nome">Fígado e vesícula</span></button>
+          <button class="ponto" type="button" data-parte="delgado" aria-controls="ficha-delgado" aria-pressed="false"><span class="ponto-num" aria-hidden="true">4</span><span class="ponto-nome">Intestino delgado</span></button>
+          <button class="ponto" type="button" data-parte="grosso" aria-controls="ficha-grosso" aria-pressed="false"><span class="ponto-num" aria-hidden="true">5</span><span class="ponto-nome">Intestino grosso</span></button>
+        </div>
+        <div class="pedestal" aria-hidden="true"></div>
+        <figcaption class="sr-only">Modelo de ensino que gira. Cada número abre uma ficha ao lado.</figcaption>
+      </figure>
+
+      <div class="mostrador">
+        <label class="mostrador-rotulo" for="giro">Girar o modelo</label>
+        <div class="mostrador-trilho">
+          <span aria-hidden="true">0°</span>
+          <input id="giro" type="range" min="0" max="40" step="1" value="0" aria-valuetext="0 graus">
+          <span aria-hidden="true">40°</span>
+        </div>
+        <span class="mostrador-leitura" aria-hidden="true"><span class="mostrador-graus">00</span>°</span>
+        <button class="mostrador-pausa" type="button" aria-pressed="false" hidden>Pausar o giro</button>
+      </div>
+    </div>
+
+    <aside class="fichas" id="fichas" aria-label="Ficha da parte escolhida">
+      <button class="fichas-fechar" type="button" aria-label="Fechar a ficha">Fechar</button>
+      <article class="ficha ficha-inicio is-ativa" id="ficha-inicio" tabindex="-1">
+        <p class="ficha-rotulo">Como ler</p>
+        <h2 class="ficha-titulo">Este atlas é um <em class="serifa">modelo</em></h2>
+        <p>O corpo de uma criança, em modelo de ensino. Cada número é uma parada do caminho que a comida faz.</p>
+        <ol class="indice" aria-label="Partes do atlas">
+          <li><button type="button" data-ir="esofago"><span class="indice-num">01</span>Esôfago</button></li>
+          <li><button type="button" data-ir="estomago"><span class="indice-num">02</span>Estômago</button></li>
+          <li><button type="button" data-ir="figado"><span class="indice-num">03</span>Fígado e vesícula</button></li>
+          <li><button type="button" data-ir="delgado"><span class="indice-num">04</span>Intestino delgado</button></li>
+          <li><button type="button" data-ir="grosso"><span class="indice-num">05</span>Intestino grosso</button></li>
+        </ol>
+        <p class="ficha-nota">Texto de orientação. Não substitui a consulta.</p>
+      </article>
+
+      <article class="ficha" id="ficha-esofago" tabindex="-1" data-n="1">
+        <div class="ficha-orgao" aria-hidden="true"><img data-src="assets/orgaos/esofago-440.webp" data-srcset="assets/orgaos/esofago-440.webp 1x, assets/orgaos/esofago-880.webp 2x" alt="" width="157" height="440"></div>
+        <p class="ficha-rotulo">Parada 01 de 05</p>
+        <h2 class="ficha-titulo">Esôfago</h2>
+        <p class="ficha-apelido">da boca até o estômago</p>
+        <p>Leva o leite e a comida da boca até o estômago, empurrando com ondas de músculo.</p>
+        <p class="ficha-traz-rotulo">O que traz as famílias</p>
+        <h3 class="ficha-traz">Golfada e refluxo</h3>
+        <p>Golfar depois de mamar é muito comum nos primeiros meses e, na maioria dos bebês, melhora sozinho ao longo do primeiro ano. Vale consultar quando o bebê chora muito ao mamar, recusa a mamada, vomita com força ou não ganha peso.</p>
+        <a class="ficha-cta" data-whats="golfada e refluxo" href="https://wa.me/5513996811279">Conversar sobre golfada e refluxo <span class="seta" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="ficha" id="ficha-estomago" tabindex="-1" data-n="2">
+        <div class="ficha-orgao" aria-hidden="true"><img data-src="assets/orgaos/estomago-440.webp" data-srcset="assets/orgaos/estomago-440.webp 1x, assets/orgaos/estomago-880.webp 2x" alt="" width="389" height="440"></div>
+        <p class="ficha-rotulo">Parada 02 de 05</p>
+        <h2 class="ficha-titulo">Estômago</h2>
+        <p class="ficha-apelido">onde a digestão começa a valer</p>
+        <p>Guarda o que a criança comeu e mistura tudo com o suco do estômago, que começa a digestão.</p>
+        <p class="ficha-traz-rotulo">O que traz as famílias</p>
+        <h3 class="ficha-traz">Dor de barriga que vai e volta</h3>
+        <p>Na maior parte das crianças, a dor que vai e volta não tem uma doença grave por trás, mas merece ser avaliada. Procure logo se a dor acorda a criança, vem com febre, vômitos, perda de peso ou sangue nas fezes.</p>
+        <a class="ficha-cta" data-whats="dor de barriga que vai e volta" href="https://wa.me/5513996811279">Conversar sobre dor de barriga <span class="seta" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="ficha" id="ficha-figado" tabindex="-1" data-n="3">
+        <div class="ficha-orgao" aria-hidden="true"><img data-src="assets/orgaos/figado-440.webp" data-srcset="assets/orgaos/figado-440.webp 1x, assets/orgaos/figado-880.webp 2x" alt="" width="583" height="440"></div>
+        <p class="ficha-rotulo">Parada 03 de 05</p>
+        <h2 class="ficha-titulo">Fígado e vesícula</h2>
+        <p class="ficha-apelido">a fábrica da bile</p>
+        <p>O fígado produz a bile, que ajuda a digerir a gordura. A vesícula, logo embaixo, guarda essa bile até a hora da refeição.</p>
+        <p class="ficha-traz-rotulo">O que traz as famílias</p>
+        <h3 class="ficha-traz">Bebê amarelinho que não melhora</h3>
+        <p>A pele amarelada é comum nos primeiros dias de vida. Se continuar depois de duas semanas, principalmente com fezes claras ou xixi escuro, o bebê precisa ser avaliado logo.</p>
+        <a class="ficha-cta" data-whats="bebê amarelinho" href="https://wa.me/5513996811279">Conversar sobre o bebê amarelinho <span class="seta" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="ficha" id="ficha-delgado" tabindex="-1" data-n="4">
+        <div class="ficha-orgao" aria-hidden="true"><img data-src="assets/orgaos/delgado-440.webp" data-srcset="assets/orgaos/delgado-440.webp 1x, assets/orgaos/delgado-880.webp 2x" alt="" width="433" height="440"></div>
+        <p class="ficha-rotulo">Parada 04 de 05</p>
+        <h2 class="ficha-titulo">Intestino delgado</h2>
+        <p class="ficha-apelido">a parte mais longa do caminho</p>
+        <p>É onde a maior parte dos nutrientes passa da comida para o sangue.</p>
+        <p class="ficha-traz-rotulo">O que traz as famílias</p>
+        <h3 class="ficha-traz">Alergia ao leite e doença celíaca</h3>
+        <p>Nas duas, o intestino reage a um alimento: a proteína do leite de vaca ou o glúten. Não tire alimentos por conta própria. Além de pesar no crescimento, isso pode atrapalhar o diagnóstico.</p>
+        <a class="ficha-cta" data-whats="alergia ao leite ou doença celíaca" href="https://wa.me/5513996811279">Conversar sobre alergia e celíaca <span class="seta" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="ficha" id="ficha-grosso" tabindex="-1" data-n="5">
+        <div class="ficha-orgao" aria-hidden="true"><img data-src="assets/orgaos/grosso-440.webp" data-srcset="assets/orgaos/grosso-440.webp 1x, assets/orgaos/grosso-880.webp 2x" alt="" width="364" height="440"></div>
+        <p class="ficha-rotulo">Parada 05 de 05</p>
+        <h2 class="ficha-titulo">Intestino grosso</h2>
+        <p class="ficha-apelido">o fim do caminho</p>
+        <p>Absorve a água que sobrou e forma as fezes, que seguem até o reto.</p>
+        <p class="ficha-traz-rotulo">O que traz as famílias</p>
+        <h3 class="ficha-traz">Intestino preso</h3>
+        <p>Quando as fezes ficam paradas, endurecem e doem na saída. A criança passa a segurar, e o ciclo continua. Tem tratamento, com orientação para a família e acompanhamento.</p>
+        <a class="ficha-cta" data-whats="intestino preso" href="https://wa.me/5513996811279">Conversar sobre intestino preso <span class="seta" aria-hidden="true">→</span></a>
+      </article>
+
+      <div class="ficha-passos" hidden>
+        <button class="passo passo-ant" type="button">← Anterior</button>
+        <button class="passo passo-indice" type="button">Índice</button>
+        <button class="passo passo-prox" type="button">Próxima →</button>
+      </div>
+    </aside>
+
+    <svg class="guia" aria-hidden="true" focusable="false"><path d=""/><circle r="3"/></svg>
+  </section>
+
+  <section class="caminho" id="caminho" aria-labelledby="caminho-titulo">
+    <div class="caminho-cabeca">
+            <h2 id="caminho-titulo">O caminho da comida, <em class="serifa">parada</em> por parada.</h2>
+      <p>Da primeira mamada ao fim do intestino, são cinco paradas. Cada uma mostra o que costuma ser normal e quando procurar o médico.</p>
+    </div>
+
+    <div class="paradas" id="paradas">
+      <svg class="trilha" aria-hidden="true" focusable="false">
+        <path class="trilha-fantasma" d=""/>
+        <path class="trilha-giz" d="" pathLength="1"/>
+        <path class="trilha-tinta" d="" pathLength="1"/>
+        <g class="bolinha" transform="translate(-60 -60)">
+          <circle class="bolinha-halo" r="19"/>
+          <circle class="bolinha-corpo" r="12"/>
+          <g class="bolinha-olhos">
+            <circle cx="-4" cy="-2.5" r="2.9" fill="#fff"/><circle cx="4" cy="-2.5" r="2.9" fill="#fff"/>
+            <circle cx="-3.4" cy="-2" r="1.4" fill="#14110E"/><circle cx="4.6" cy="-2" r="1.4" fill="#14110E"/>
+          </g>
+          <path class="bolinha-boca" d="M-3.6 3.6 Q0 6.8 3.6 3.6"/>
+        </g>
+      </svg>
+
+      <p class="nota nota-inicio"><span>esta é a bolinha de comida.<br>role a página e siga ela!</span>
+        <svg class="rabisco rabisco-seta" viewBox="0 0 80 50" aria-hidden="true"><path pathLength="1" d="M76 10 C 56 4, 30 10, 14 34"/><path pathLength="1" d="M24 34 L13 36 L12 24"/></svg>
+      </p>
+
+      <article class="parada" id="parada-esofago" aria-labelledby="p1-titulo">
+        <div class="parada-orgao">
+          <div class="orgao-flutua">
+            <img src="assets/orgaos/esofago-440.webp" srcset="assets/orgaos/esofago-440.webp 1x, assets/orgaos/esofago-880.webp 2x" width="157" height="440" loading="lazy" decoding="async" alt="Modelo do esôfago de uma criança, com um recorte que mostra as dobras de dentro.">
+            <span class="adesivo" aria-hidden="true">1</span>
+          </div>
+          <p class="nota nota-orgao nota-direita" aria-hidden="true"><span>o tobogã da comida!</span>
+            <svg class="rabisco rabisco-seta" viewBox="0 0 80 50"><path pathLength="1" d="M76 10 C 56 4, 30 10, 14 34"/><path pathLength="1" d="M24 34 L13 36 L12 24"/></svg>
+          </p>
+        </div>
+        <div class="parada-texto">
+          <p class="parada-rotulo">Parada 01 de 05</p>
+          <h3 class="parada-titulo" id="p1-titulo">Esôfago <span class="parada-apelido">da boca até o estômago</span></h3>
+          <p class="parada-faz">Um tubo de músculo que leva o leite e a comida até o estômago, em ondas. No bebê, a passagem para o estômago ainda deixa o leite voltar com facilidade.</p>
+          <div class="parada-normal">
+            <p class="parada-sub"><svg class="rabisco rabisco-certo" viewBox="0 0 28 24" aria-hidden="true"><path pathLength="1" d="M3 13 L10 20 L25 4"/></svg>Costuma ser normal</p>
+            <p>Golfar um pouco depois de mamar, sem sofrimento, com o bebê ganhando peso. Na maioria dos bebês, melhora sozinho ao longo do primeiro ano.</p>
+          </div>
+          <div class="parada-alerta">
+            <p class="parada-sub">Procure o médico se</p>
+            <ul>
+              <li>o vômito sai em jato, verde ou com sangue</li>
+              <li>o bebê não ganha peso ou recusa as mamadas</li>
+              <li>ele chora muito e se contorce ao mamar</li>
+              <li>a golfada começa depois dos 6 meses ou não melhora depois de 1 ano</li>
+            </ul>
+          </div>
+          <a class="parada-cta" data-whats="golfada e refluxo" href="https://wa.me/5513996811279">Conversar sobre golfada e refluxo <span class="seta" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="parada" id="parada-estomago" aria-labelledby="p2-titulo">
+        <div class="parada-orgao">
+          <div class="orgao-flutua">
+            <img src="assets/orgaos/estomago-440.webp" srcset="assets/orgaos/estomago-440.webp 1x, assets/orgaos/estomago-880.webp 2x" width="389" height="440" loading="lazy" decoding="async" alt="Modelo do estômago de uma criança, com um recorte que mostra as dobras grossas de dentro.">
+            <span class="adesivo" aria-hidden="true">2</span>
+          </div>
+          <p class="nota nota-orgao nota-esquerda" aria-hidden="true"><span>mistura tudo,<br>tipo liquidificador!</span>
+            <svg class="rabisco rabisco-seta" viewBox="0 0 80 50"><path pathLength="1" d="M76 10 C 56 4, 30 10, 14 34"/><path pathLength="1" d="M24 34 L13 36 L12 24"/></svg>
+          </p>
+        </div>
+        <div class="parada-texto">
+          <p class="parada-rotulo">Parada 02 de 05</p>
+          <h3 class="parada-titulo" id="p2-titulo">Estômago <span class="parada-apelido">onde a digestão começa a valer</span></h3>
+          <p class="parada-faz">Guarda o que a criança comeu, mistura com o suco do estômago e solta aos poucos para o intestino.</p>
+          <div class="parada-normal">
+            <p class="parada-sub"><svg class="rabisco rabisco-certo" viewBox="0 0 28 24" aria-hidden="true"><path pathLength="1" d="M3 13 L10 20 L25 4"/></svg>Costuma ser normal</p>
+            <p>Dor perto do umbigo que vai e volta, numa criança que cresce bem. Na maioria das vezes não há doença grave por trás, mas a dor é real e merece atenção.</p>
+          </div>
+          <div class="parada-alerta">
+            <p class="parada-sub">Procure o médico se</p>
+            <ul>
+              <li>vem com diarreia forte, inclusive à noite</li>
+              <li>vem com febre, vômitos repetidos ou perda de peso</li>
+              <li>aparece sangue nas fezes</li>
+              <li>a dor fica sempre do mesmo lado, longe do umbigo</li>
+            </ul>
+          </div>
+          <a class="parada-cta" data-whats="dor de barriga que vai e volta" href="https://wa.me/5513996811279">Conversar sobre dor de barriga <span class="seta" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="parada" id="parada-figado" aria-labelledby="p3-titulo">
+        <div class="parada-orgao">
+          <div class="orgao-flutua">
+            <img src="assets/orgaos/figado-440.webp" srcset="assets/orgaos/figado-440.webp 1x, assets/orgaos/figado-880.webp 2x" width="583" height="440" loading="lazy" decoding="async" alt="Modelo do fígado de uma criança, com a vesícula verde logo embaixo.">
+            <span class="adesivo" aria-hidden="true">3</span>
+          </div>
+          <p class="nota nota-orgao nota-direita nota-alta" aria-hidden="true"><span>o maior órgão<br>dentro da barriga!</span>
+            <svg class="rabisco rabisco-seta" viewBox="0 0 80 50"><path pathLength="1" d="M76 10 C 56 4, 30 10, 14 34"/><path pathLength="1" d="M24 34 L13 36 L12 24"/></svg>
+          </p>
+        </div>
+        <div class="parada-texto">
+          <p class="parada-rotulo">Parada 03 de 05</p>
+          <h3 class="parada-titulo" id="p3-titulo">Fígado e vesícula <span class="parada-apelido">a fábrica da bile</span></h3>
+          <p class="parada-faz">O fígado faz a bile, que ajuda a digerir a gordura, e cuida de muitas outras tarefas do corpo. A vesícula guarda a bile até a hora da refeição.</p>
+          <div class="parada-normal">
+            <p class="parada-sub"><svg class="rabisco rabisco-certo" viewBox="0 0 28 24" aria-hidden="true"><path pathLength="1" d="M3 13 L10 20 L25 4"/></svg>Costuma ser normal</p>
+            <p>A pele amarelada nos primeiros dias de vida, que vai sumindo sozinha.</p>
+          </div>
+          <div class="parada-alerta">
+            <p class="parada-sub">Procure o médico se</p>
+            <ul>
+              <li>o bebê continua amarelo depois de 2 semanas de vida</li>
+              <li>as fezes ficam claras, cor de massa ou esbranquiçadas</li>
+              <li>o xixi fica escuro, cor de chá</li>
+            </ul>
+            <p class="parada-alerta-nota">Nesses casos, a avaliação precisa ser logo, sem esperar a próxima consulta de rotina.</p>
+          </div>
+          <a class="parada-cta" data-whats="bebê amarelinho" href="https://wa.me/5513996811279">Conversar sobre o bebê amarelinho <span class="seta" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="parada" id="parada-delgado" aria-labelledby="p4-titulo">
+        <div class="parada-orgao">
+          <div class="orgao-flutua">
+            <img src="assets/orgaos/delgado-440.webp" srcset="assets/orgaos/delgado-440.webp 1x, assets/orgaos/delgado-880.webp 2x" width="433" height="440" loading="lazy" decoding="async" alt="Modelo do intestino delgado de uma criança, todo enrolado, com um recorte que mostra as vilosidades por dentro.">
+            <span class="adesivo" aria-hidden="true">4</span>
+          </div>
+          <p class="nota nota-orgao nota-esquerda nota-baixa" aria-hidden="true"><span>esticado, ele é bem mais<br>comprido que a criança!</span>
+            <svg class="rabisco rabisco-seta" viewBox="0 0 80 50"><path pathLength="1" d="M76 10 C 56 4, 30 10, 14 34"/><path pathLength="1" d="M24 34 L13 36 L12 24"/></svg>
+          </p>
+        </div>
+        <div class="parada-texto">
+          <p class="parada-rotulo">Parada 04 de 05</p>
+          <h3 class="parada-titulo" id="p4-titulo">Intestino delgado <span class="parada-apelido">a parte mais longa do caminho</span></h3>
+          <p class="parada-faz">É onde a maior parte dos nutrientes passa da comida para o sangue, por dobrinhas muito pequenas na parede, as vilosidades.</p>
+          <div class="parada-normal">
+            <p class="parada-sub"><svg class="rabisco rabisco-certo" viewBox="0 0 28 24" aria-hidden="true"><path pathLength="1" d="M3 13 L10 20 L25 4"/></svg>Costuma ser normal</p>
+            <p>O cocô mudar de cor e de consistência conforme a alimentação, numa criança que come, cresce e se desenvolve bem.</p>
+          </div>
+          <div class="parada-alerta">
+            <p class="parada-sub">Procure o médico se</p>
+            <ul>
+              <li>o bebê tem sangue ou muco nas fezes</li>
+              <li>aparecem vômitos, diarreia ou manchas na pele depois do leite</li>
+              <li>a diarreia não passa, a barriga fica estufada ou a criança para de ganhar peso</li>
+            </ul>
+            <p class="parada-alerta-nota">Não tire o leite nem o glúten por conta própria: o exame da doença celíaca precisa ser feito com glúten na alimentação.</p>
+          </div>
+          <a class="parada-cta" data-whats="alergia ao leite ou doença celíaca" href="https://wa.me/5513996811279">Conversar sobre alergia e celíaca <span class="seta" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="parada" id="parada-grosso" aria-labelledby="p5-titulo">
+        <div class="parada-orgao">
+          <div class="orgao-flutua">
+            <img src="assets/orgaos/grosso-440.webp" srcset="assets/orgaos/grosso-440.webp 1x, assets/orgaos/grosso-880.webp 2x" width="364" height="440" loading="lazy" decoding="async" alt="Modelo do intestino grosso de uma criança, em forma de moldura, terminando no reto.">
+            <span class="adesivo" aria-hidden="true">5</span>
+          </div>
+          <p class="nota nota-orgao nota-direita" aria-hidden="true"><span>parece a moldura<br>de um quadro!</span>
+            <svg class="rabisco rabisco-seta" viewBox="0 0 80 50"><path pathLength="1" d="M76 10 C 56 4, 30 10, 14 34"/><path pathLength="1" d="M24 34 L13 36 L12 24"/></svg>
+          </p>
+        </div>
+        <div class="parada-texto">
+          <p class="parada-rotulo">Parada 05 de 05</p>
+          <h3 class="parada-titulo" id="p5-titulo">Intestino grosso <span class="parada-apelido">o fim do caminho</span></h3>
+          <p class="parada-faz">Absorve a água que sobrou e forma as fezes, que ficam no reto até a hora de ir ao banheiro.</p>
+          <div class="parada-normal">
+            <p class="parada-sub"><svg class="rabisco rabisco-certo" viewBox="0 0 28 24" aria-hidden="true"><path pathLength="1" d="M3 13 L10 20 L25 4"/></svg>Costuma ser normal</p>
+            <p>O ritmo muda de criança para criança. O bebê que mama só no peito pode passar alguns dias sem fazer cocô, desde que as fezes saiam moles e ele esteja bem.</p>
+          </div>
+          <div class="parada-alerta">
+            <p class="parada-sub">Procure o médico se</p>
+            <ul>
+              <li>faz cocô duas vezes por semana ou menos, ou as fezes são duras e doem</li>
+              <li>a criança segura o cocô ou suja a roupa sem perceber</li>
+              <li>o intestino preso começou já no primeiro mês de vida</li>
+              <li>vem com barriga muito estufada, vômitos ou sangue</li>
+            </ul>
+            <p class="parada-alerta-nota">Intestino preso tem tratamento, com orientação para a família e acompanhamento.</p>
+          </div>
+          <a class="parada-cta" data-whats="intestino preso" href="https://wa.me/5513996811279">Conversar sobre intestino preso <span class="seta" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <p class="nota nota-fim" aria-hidden="true"><span>fim do caminho!</span>
+        <svg class="rabisco rabisco-estrela" viewBox="0 0 24 24"><path pathLength="1" d="M12 2.5 L14.4 9.1 L21.3 9.3 L15.9 13.6 L17.9 20.4 L12 16.4 L6.1 20.4 L8.1 13.6 L2.7 9.3 L9.6 9.1 Z"/></svg>
+      </p>
+    </div>
+  </section>
+
+  <section class="medico" id="medico" aria-labelledby="medico-titulo">
+    <figure class="retrato" data-revela>
+      <div class="retrato-arco" aria-hidden="true"></div>
+      <svg class="rabisco retrato-giz" viewBox="0 0 813 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" vector-effect="non-scaling-stroke" d="M8 985 C 5 800, 3 610, 9 425 C 20 190, 215 10, 408 12 C 612 14, 798 196, 805 432 C 810 625, 808 815, 803 985"/></svg>
+      <picture>
+        <source type="image/avif" srcset="assets/medico/retrato-640.avif 640w, assets/medico/retrato-960.avif 960w, assets/medico/retrato-1280.avif 1280w" sizes="(max-width: 767px) 86vw, (max-width: 900px) 34rem, 38vw">
+        <img class="retrato-foto" src="assets/medico/retrato-960.webp" srcset="assets/medico/retrato-640.webp 640w, assets/medico/retrato-960.webp 960w, assets/medico/retrato-1280.webp 1280w" sizes="(max-width: 767px) 86vw, (max-width: 900px) 34rem, 38vw" width="1280" height="1613" loading="lazy" decoding="async" alt="Retrato do Dr. Marcello Ruiz, de jaleco branco.">
+      </picture>
+      <p class="nota nota-retrato" aria-hidden="true"><span>o médico<br>da barriga!</span>
+        <svg class="rabisco rabisco-seta" viewBox="0 0 80 50"><path pathLength="1" d="M76 10 C 56 4, 30 10, 14 34"/><path pathLength="1" d="M24 34 L13 36 L12 24"/></svg>
+      </p>
+    </figure>
+
+    <div class="medico-texto">
+      <h2 id="medico-titulo">Quem <em class="serifa">cuida</em> da barriga do seu filho.</h2>
+      <p class="medico-nome"><strong>Dr. Marcello Ruiz</strong>, gastroenterologista pediátrico. Atende do recém-nascido ao adolescente e explica tudo com calma, numa linguagem que a família entende.</p>
+      <ul class="titulos">
+        <li data-revela><span class="titulo-grande">Mestrado<svg class="rabisco sublinha" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" vector-effect="non-scaling-stroke" d="M3 9 C 40 4, 90 12, 130 7 S 185 5, 197 8"/></svg></span><span class="titulo-onde">pela Unifesp</span></li>
+        <li data-revela><span class="titulo-grande">Doutorado<svg class="rabisco sublinha" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" vector-effect="non-scaling-stroke" d="M3 9 C 40 4, 90 12, 130 7 S 185 5, 197 8"/></svg></span><span class="titulo-onde">pela Unifesp</span></li>
+        <li data-revela><span class="titulo-grande">26 anos<svg class="rabisco sublinha" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" vector-effect="non-scaling-stroke" d="M3 9 C 40 4, 90 12, 130 7 S 185 5, 197 8"/></svg></span><span class="titulo-onde">como médico e professor de medicina</span></li>
+      </ul>
+      <dl class="medico-ficha">
+        <div><dt>Registro</dt><dd>CRM 85878 · RQE 150713</dd></div>
+        <div><dt>Atende</dt><dd>Santos, São Paulo e por vídeo</dd></div>
+      </dl>
+      <a class="botao" data-whats="uma consulta" href="https://wa.me/5513996811279">Agendar com o Dr. Marcello <span class="seta" aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="como" id="a-consulta" aria-labelledby="como-titulo">
+    <div class="como-cabeca">
+            <h2 id="como-titulo">Uma consulta longa, <em class="serifa">sem pressa</em>.</h2>
+      <p>Para entender a história toda da criança e a família sair do consultório com um plano claro.</p>
+    </div>
+
+    <div class="como-grade">
+      <ol class="etapas">
+        <li class="etapa" data-revela>
+          <span class="adesivo adesivo-etapa" aria-hidden="true">1</span>
+          <h3>Ouvir a história toda</h3>
+          <p>A conversa com a família e o exame da criança são feitos com calma, sem pressa e sem julgamento.</p>
+        </li>
+        <li class="etapa" data-revela>
+          <span class="adesivo adesivo-etapa" aria-hidden="true">2</span>
+          <h3>Explicar o que está acontecendo</h3>
+          <p>As hipóteses são explicadas com clareza, e os exames entram só quando são mesmo necessários.</p>
+        </li>
+        <li class="etapa" data-revela>
+          <span class="adesivo adesivo-etapa" aria-hidden="true">3</span>
+          <h3>Sair com um plano</h3>
+          <p>Um tratamento pensado para o seu filho, com retorno para acompanhar a evolução de perto.</p>
+        </li>
+      </ol>
+
+      <div class="levar" data-revela>
+        <span class="fita fita-esquerda" aria-hidden="true"></span>
+        <span class="fita fita-direita" aria-hidden="true"></span>
+        <h3 class="levar-titulo">o que levar na consulta:</h3>
+        <ul class="levar-lista">
+          <li><svg class="rabisco caixinha" viewBox="0 0 30 30" aria-hidden="true" focusable="false"><path class="caixinha-borda" d="M5 6.5 C 11 5, 19 5.6, 25.5 5 C 25 11, 25.6 18, 25 25.2 C 18 25.8, 11 24.9, 4.6 25.4 C 5.3 18, 4.4 12, 5 6.5 Z"/><path pathLength="1" d="M8.5 15.5 L13.5 21 L27 4"/></svg>a caderneta da criança</li>
+          <li><svg class="rabisco caixinha" viewBox="0 0 30 30" aria-hidden="true" focusable="false"><path class="caixinha-borda" d="M5 6.5 C 11 5, 19 5.6, 25.5 5 C 25 11, 25.6 18, 25 25.2 C 18 25.8, 11 24.9, 4.6 25.4 C 5.3 18, 4.4 12, 5 6.5 Z"/><path pathLength="1" d="M8.5 15.5 L13.5 21 L27 4"/></svg>exames e receitas que já tiver</li>
+          <li><svg class="rabisco caixinha" viewBox="0 0 30 30" aria-hidden="true" focusable="false"><path class="caixinha-borda" d="M5 6.5 C 11 5, 19 5.6, 25.5 5 C 25 11, 25.6 18, 25 25.2 C 18 25.8, 11 24.9, 4.6 25.4 C 5.3 18, 4.4 12, 5 6.5 Z"/><path pathLength="1" d="M8.5 15.5 L13.5 21 L27 4"/></svg>os remédios que ela toma</li>
+          <li><svg class="rabisco caixinha" viewBox="0 0 30 30" aria-hidden="true" focusable="false"><path class="caixinha-borda" d="M5 6.5 C 11 5, 19 5.6, 25.5 5 C 25 11, 25.6 18, 25 25.2 C 18 25.8, 11 24.9, 4.6 25.4 C 5.3 18, 4.4 12, 5 6.5 Z"/><path pathLength="1" d="M8.5 15.5 L13.5 21 L27 4"/></svg>uma foto do cocô (sim, ajuda!)</li>
+          <li><svg class="rabisco caixinha" viewBox="0 0 30 30" aria-hidden="true" focusable="false"><path class="caixinha-borda" d="M5 6.5 C 11 5, 19 5.6, 25.5 5 C 25 11, 25.6 18, 25 25.2 C 18 25.8, 11 24.9, 4.6 25.4 C 5.3 18, 4.4 12, 5 6.5 Z"/><path pathLength="1" d="M8.5 15.5 L13.5 21 L27 4"/></svg>as dúvidas anotadas</li>
+        </ul>
+        <p class="levar-nota">Se a consulta for por vídeo, deixe tudo isso por perto.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="onde" id="onde" aria-labelledby="onde-titulo">
+    <div class="onde-cabeca">
+            <h2 id="onde-titulo">Em Santos, em São Paulo ou <em class="serifa">por vídeo</em>.</h2>
+    </div>
+
+    <ul class="postais">
+      <li class="postal" data-revela>
+        <svg class="selo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <g class="rabisco"><circle cx="40" cy="22" r="8" pathLength="1"/><path pathLength="1" d="M40 7 L40 10 M51 11 L49 13 M55 22 L52 22 M29 11 L31 13"/><path pathLength="1" d="M6 40 C 12 34, 18 34, 24 40 C 30 46, 36 46, 42 40 C 48 34, 54 34, 58 39"/><path pathLength="1" d="M6 51 C 12 45, 18 45, 24 51 C 30 57, 36 57, 42 51 C 48 45, 54 45, 58 50"/></g>
+        </svg>
+        <p class="postal-rotulo">Santos</p>
+        <h3>Livance, Gonzaga</h3>
+        <address>Av. Anna Costa, 228, 20º e 21º andares<br>Gonzaga, Santos · <span class="inteiro">CEP 11060-000</span></address>
+        <button class="postal-fotos" type="button" data-unidade="unidade-santos" aria-haspopup="dialog">
+          <span class="polaroides" aria-hidden="true"><img src="assets/unidades/santos-1-mini.webp" width="240" height="160" alt="" loading="lazy" decoding="async"><img src="assets/unidades/santos-2-mini.webp" width="240" height="160" alt="" loading="lazy" decoding="async"><img src="assets/unidades/santos-3-mini.webp" width="240" height="160" alt="" loading="lazy" decoding="async"></span>
+          <span class="postal-fotos-texto">Ver a unidade<small>4 fotos e tour 360°</small></span>
+        </button>
+        <div class="postal-acoes">
+          <a class="postal-cta" data-whats="em Santos" href="https://wa.me/5513996811279">Agendar em Santos <span class="seta" aria-hidden="true">→</span></a>
+          <a class="postal-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Anna%20Costa%2C%20228%2C%20Santos%20SP" target="_blank" rel="noopener">Ver no mapa</a>
+        </div>
+      </li>
+      <li class="postal" data-revela>
+        <svg class="selo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <g class="rabisco"><path pathLength="1" d="M5 56 L59 56"/><path pathLength="1" d="M9 56 L9 30 L19 30 L19 56"/><path pathLength="1" d="M22 56 L22 12 L34 12 L34 56"/><path pathLength="1" d="M37 56 L37 24 L46 24 L46 56"/><path pathLength="1" d="M49 56 L49 36 L57 36 L57 56"/><path pathLength="1" d="M26 19 L30 19 M26 26 L30 26 M26 33 L30 33 M26 40 L30 40 M40 31 L43 31 M40 38 L43 38"/></g>
+        </svg>
+        <p class="postal-rotulo">São Paulo</p>
+        <h3>Livance, Ibirapuera</h3>
+        <address>R. Agostinho Rodrigues Filho, 550<br>Vila Clementino, São Paulo · <span class="inteiro">CEP 04026-040</span></address>
+        <button class="postal-fotos" type="button" data-unidade="unidade-ibirapuera" aria-haspopup="dialog">
+          <span class="polaroides" aria-hidden="true"><img src="assets/unidades/ibira-1-mini.webp" width="240" height="160" alt="" loading="lazy" decoding="async"><img src="assets/unidades/ibira-2-mini.webp" width="240" height="160" alt="" loading="lazy" decoding="async"><img src="assets/unidades/ibira-3-mini.webp" width="240" height="160" alt="" loading="lazy" decoding="async"></span>
+          <span class="postal-fotos-texto">Ver a unidade<small>5 fotos da pediatria</small></span>
+        </button>
+        <div class="postal-acoes">
+          <a class="postal-cta" data-whats="em São Paulo" href="https://wa.me/5513996811279">Agendar em São Paulo <span class="seta" aria-hidden="true">→</span></a>
+          <a class="postal-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Agostinho%20Rodrigues%20Filho%2C%20550%2C%20S%C3%A3o%20Paulo%20SP" target="_blank" rel="noopener">Ver no mapa</a>
+        </div>
+      </li>
+      <li class="postal" data-revela>
+        <svg class="selo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <g class="rabisco"><path pathLength="1" d="M8 12 C 22 10.5, 42 10.8, 56 12 C 57 22, 56.6 33, 56 43 C 42 44, 22 43.6, 8 43 C 7.2 33, 7.4 22, 8 12 Z"/><path pathLength="1" d="M26 54 L38 54 M32 44 L32 54"/><circle cx="26" cy="24" r="1.4" pathLength="1"/><circle cx="38" cy="24" r="1.4" pathLength="1"/><path pathLength="1" d="M24 31 C 28 36, 36 36, 40 31"/></g>
+        </svg>
+        <p class="postal-rotulo">Telemedicina</p>
+        <h3>Por vídeo</h3>
+        <address>De onde a família estiver.<br>O horário é combinado no agendamento.</address>
+        <div class="postal-acoes">
+          <a class="postal-cta" data-whats="por vídeo" href="https://wa.me/5513996811279">Agendar por vídeo <span class="seta" aria-hidden="true">→</span></a>
+        </div>
+      </li>
+    </ul>
+
+    <p class="onde-reembolso" data-revela><svg class="rabisco rabisco-certo" viewBox="0 0 28 24" aria-hidden="true" focusable="false"><path pathLength="1" d="M3 13 L10 20 L25 4"/></svg>O atendimento é particular, com recibo (CRM e CNPJ) para você pedir reembolso ao seu plano de saúde.</p>
+  </section>
+
+  <section class="duvidas" id="duvidas" aria-labelledby="duvidas-titulo">
+    <div class="duvidas-cabeca">
+            <h2 id="duvidas-titulo">O que as famílias <em class="serifa">perguntam</em>.</h2>
+      <p class="nota nota-duvidas" aria-hidden="true"><span>pode perguntar,<br>não tem pergunta boba!</span>
+        <svg class="rabisco rabisco-seta" viewBox="0 0 80 50"><path pathLength="1" d="M4 12 C 26 4, 52 10, 68 34"/><path pathLength="1" d="M56 34 L68 36 L70 24"/></svg>
+      </p>
+    </div>
+    <div class="perguntas">
+      <details class="pergunta" name="duvida">
+        <summary>O que o gastropediatra trata?<span class="mais" aria-hidden="true"></span></summary>
+        <div class="resposta"><p>Refluxo e vômitos frequentes, cólica e choro excessivo no bebê, alergia ao leite e outras alergias alimentares, intestino preso, diarreia que não passa, doença celíaca e intolerâncias, dor de barriga que vai e volta e dificuldade para ganhar peso.</p></div>
+      </details>
+      <details class="pergunta" name="duvida">
+        <summary>De que idade ele atende?<span class="mais" aria-hidden="true"></span></summary>
+        <div class="resposta"><p>Do recém-nascido ao adolescente.</p></div>
+      </details>
+      <details class="pergunta" name="duvida">
+        <summary>A consulta é pelo convênio?<span class="mais" aria-hidden="true"></span></summary>
+        <div class="resposta"><p>O atendimento é particular. Emitimos recibo com CRM e CNPJ para você pedir reembolso ao seu plano de saúde.</p></div>
+      </details>
+      <details class="pergunta" name="duvida">
+        <summary>Pode ser por vídeo?<span class="mais" aria-hidden="true"></span></summary>
+        <div class="resposta"><p>Pode. A consulta por telemedicina é feita de onde a família estiver. No agendamento, vocês escolhem entre vídeo, Santos ou São Paulo.</p></div>
+      </details>
+      <details class="pergunta" name="duvida">
+        <summary>Como eu marco?<span class="mais" aria-hidden="true"></span></summary>
+        <div class="resposta"><p>Pelo WhatsApp <a class="sublinhado" data-whats="uma consulta" href="https://wa.me/5513996811279">(13) 99681-1279</a>. O atendimento automático responde a qualquer hora e mostra os próximos horários livres.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="insta" id="instagram" aria-labelledby="insta-titulo">
+    <div class="insta-cabeca">
+      <div class="insta-texto">
+        <h2 id="insta-titulo">Tem mais barriga no <em class="serifa">Instagram</em>.</h2>
+        <p>Dicas curtas, receitas para a lancheira e os episódios do Consultório de Brinquedo, onde os brinquedos vão ao médico.</p>
+      </div>
+      <div class="insta-perfil" data-revela>
+        <p class="nota nota-insta" aria-hidden="true"><span>segue lá!</span>
+          <svg class="rabisco rabisco-seta" viewBox="0 0 80 50"><path pathLength="1" d="M4 30 C 22 8, 50 6, 70 22"/><path pathLength="1" d="M58 24 L70 22 L68 10"/></svg>
+        </p>
+        <a class="insta-adesivo" href="https://www.instagram.com/drmarcelloruizgastroped/" target="_blank" rel="noopener">
+          <span class="insta-icone" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle class="insta-ponto" cx="17.3" cy="6.7" r="1.15"/></svg></span>
+          <span class="insta-arroba">@drmarcelloruizgastroped</span>
+          <span class="insta-seguir">Seguir no Instagram <span class="seta" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </div>
+
+    <ul class="insta-posts">
+      <li class="insta-item" data-revela>
+        <a class="insta-post" href="https://www.instagram.com/reel/DgNYI-RRuvU/" target="_blank" rel="noopener">
+          <span class="insta-midia">
+            <video class="insta-video" muted playsinline loop preload="none" width="720" height="960" poster="assets/instagram/salgadinho-capa.webp" data-src="assets/instagram/salgadinho.mp4" aria-hidden="true"></video>
+            <span class="insta-tipo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="3" width="18" height="18" rx="4.5"/><path d="M3 8.2 H21 M8.6 3.2 L11.4 8.2 M14.4 3.2 L17.2 8.2"/><path class="cheio" d="M10.2 11.4 L15 14.2 L10.2 17 Z"/></svg></span>
+          </span>
+          <span class="insta-legenda"><span class="insta-serie">Consultório de Brinquedo</span><strong>O salgadinho</strong><span class="sr-only">, vídeo no Instagram</span></span>
+        </a>
+      </li>
+      <li class="insta-item" data-revela>
+        <a class="insta-post" href="https://www.instagram.com/reel/DexrdGlvK_B/" target="_blank" rel="noopener">
+          <span class="insta-midia">
+            <video class="insta-video" muted playsinline loop preload="none" width="720" height="960" poster="assets/instagram/mural-capa.webp" data-src="assets/instagram/mural.mp4" aria-hidden="true"></video>
+            <span class="insta-tipo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="3" width="18" height="18" rx="4.5"/><path d="M3 8.2 H21 M8.6 3.2 L11.4 8.2 M14.4 3.2 L17.2 8.2"/><path class="cheio" d="M10.2 11.4 L15 14.2 L10.2 17 Z"/></svg></span>
+          </span>
+          <span class="insta-legenda"><span class="insta-serie">Dor de barriga frequente</span><strong>Seu filho reclama toda semana?</strong><span class="sr-only">, vídeo no Instagram</span></span>
+        </a>
+      </li>
+      <li class="insta-item" data-revela>
+        <a class="insta-post" href="https://www.instagram.com/p/Dgh-e3SImri/" target="_blank" rel="noopener">
+          <span class="insta-midia insta-carrossel">
+            <img src="assets/instagram/natal-1.webp" width="720" height="960" alt="" loading="lazy" decoding="async">
+            <img class="insta-slide" src="assets/instagram/natal-2.webp" width="720" height="960" alt="" loading="lazy" decoding="async">
+            <img class="insta-slide" src="assets/instagram/natal-3.webp" width="720" height="960" alt="" loading="lazy" decoding="async">
+            <img class="insta-slide" src="assets/instagram/natal-4.webp" width="720" height="960" alt="" loading="lazy" decoding="async">
+            <span class="insta-tipo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="7.5" y="3" width="13.5" height="13.5" rx="3"/><path d="M16.5 19.5 A1.5 1.5 0 0 1 15 21 H6 A3 3 0 0 1 3 18 V9 A1.5 1.5 0 0 1 4.5 7.5"/></svg></span>
+          </span>
+          <span class="insta-legenda"><span class="insta-serie">Alimentação do bebê</span><strong>Primeiro Natal do bebê</strong><span class="sr-only">, carrossel no Instagram</span></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="consulta" id="consulta" aria-labelledby="consulta-titulo">
+    <div class="consulta-grade">
+      <div class="consulta-texto">
+                <h2 id="consulta-titulo">Conte o que está acontecendo com a <em class="serifa circulada">barriga<svg class="rabisco rabisco-circulo" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" vector-effect="non-scaling-stroke" d="M30 60 C 8 46, 20 14, 80 9 C 140 4, 192 18, 190 40 C 188 62, 130 74, 80 72 C 36 70, 10 58, 16 38 C 20 26, 44 16, 72 12"/></svg></em> do seu filho.</h2>
+        <p class="consulta-lead">O agendamento é pelo WhatsApp, com a mensagem já pronta. A consulta pode ser em Santos, em São Paulo ou por vídeo.</p>
+        <a class="botao botao-claro" data-whats="uma consulta" href="https://wa.me/5513996811279">Agendar pelo WhatsApp <span class="seta" aria-hidden="true">→</span></a>
+      </div>
+      <div class="consulta-medico">
+        <img src="assets/medico/avatar-192.webp" width="96" height="96" alt="Dr. Marcello Ruiz" loading="lazy" decoding="async">
+        <p><strong>Dr. Marcello Ruiz</strong>
+        <span>Gastropediatra</span>
+        <span>CRM 85878 · RQE 150713</span>
+        <span>Mestrado e Doutorado pela Unifesp</span>
+        <span>26 anos como médico e professor de medicina</span>
+        <span>Santos, São Paulo e telemedicina</span></p>
+      </div>
+    </div>
+
+    <footer class="rodape">
+      <div class="rodape-texto">
+        <p class="rodape-aviso">Texto de orientação para famílias. Não substitui a consulta. Dr. Marcello Ruiz, gastropediatra · CRM 85878 · RQE 150713.</p>
+        <p class="rodape-empresa">Dr. Marcello Ruiz, Gastroenterologia Pediátrica, é marca de AMIKA Serviços Médicos LTDA · CNPJ 09.040.678/0001-72</p>
+      </div>
+      <p class="rodape-autoria"><span>Desenvolvido por</span>
+        <a class="rodape-logo" href="mailto:eduaoe@gmail.com?subject=Contato%20pelo%20site%20do%20Dr.%20Marcello" aria-label="Desenvolvido por ECM, enviar e-mail"><img src="assets/ecm.png" width="42" height="15" alt="ECM" loading="lazy" decoding="async"></a>
+      </p>
+    </footer>
+  </section>
+
+  <dialog class="unidade" id="unidade-santos" aria-labelledby="unidade-santos-titulo">
+    <div class="unidade-caixa">
+      <div class="unidade-topo">
+        <div>
+          <p class="postal-rotulo">Santos</p>
+          <h2 id="unidade-santos-titulo">Livance, Gonzaga</h2>
+          <p class="unidade-endereco">Av. Anna Costa, 228, 20º e 21º andares · Gonzaga, Santos</p>
+        </div>
+        <button class="unidade-fechar" type="button" data-fechar><span>Fechar</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 6.5 L17.5 17.5 M17.5 6.5 L6.5 17.5"/></svg></button>
+      </div>
+      <div class="unidade-palco">
+        <div class="unidade-galeria">
+          <ul class="unidade-fotos" tabindex="0" aria-label="Fotos da Livance Gonzaga">
+            <li><figure><img src="assets/unidades/santos-1-800.webp" srcset="assets/unidades/santos-1-800.webp 800w, assets/unidades/santos-1-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 60rem" width="1600" height="1067" alt="Recepção da Livance Gonzaga, com balcão de café, mesas e cadeiras azuis" loading="lazy" decoding="async"><figcaption>Recepção e café</figcaption></figure></li>
+            <li><figure><img src="assets/unidades/santos-2-800.webp" srcset="assets/unidades/santos-2-800.webp 800w, assets/unidades/santos-2-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 60rem" width="1600" height="1067" alt="Sala de espera com sofás, poltronas e uma parede de tijolos" loading="lazy" decoding="async"><figcaption>Sala de espera</figcaption></figure></li>
+            <li><figure><img src="assets/unidades/santos-3-800.webp" srcset="assets/unidades/santos-3-800.webp 800w, assets/unidades/santos-3-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 60rem" width="1600" height="1067" alt="Cantinho das crianças, com estantes em forma de casinha" loading="lazy" decoding="async"><figcaption>Cantinho das crianças</figcaption></figure></li>
+            <li><figure><img src="assets/unidades/santos-4-800.webp" srcset="assets/unidades/santos-4-800.webp 800w, assets/unidades/santos-4-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 60rem" width="1600" height="1067" alt="Consultório com mesa, maca e janela ampla" loading="lazy" decoding="async"><figcaption>Consultório</figcaption></figure></li>
+          </ul>
+          <button class="unidade-seta unidade-ant" type="button" data-passo="-1" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.5 6 L8.5 12 L14.5 18"/></svg></button>
+          <button class="unidade-seta unidade-prox" type="button" data-passo="1" aria-label="Próxima foto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.5 6 L15.5 12 L9.5 18"/></svg></button>
+          <p class="unidade-contador"><span data-atual>1</span> de 4</p>
+        </div>
+        <div class="unidade-tour" hidden></div>
+      </div>
+      <div class="unidade-acoes">
+        <a class="botao" data-whats="em Santos" href="https://wa.me/5513996811279">Agendar em Santos <span class="seta" aria-hidden="true">→</span></a>
+        <button class="unidade-360" type="button" data-tour="https://my.matterport.com/show/?m=7zNn3hHcmKZ&amp;play=1&amp;qs=1" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="9" ry="3.6"/><path d="M12 3 C 8.5 6, 8.5 18, 12 21 C 15.5 18, 15.5 6, 12 3"/></svg><span data-rotulo>Passear em 360°</span></button>
+        <a class="postal-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Anna%20Costa%2C%20228%2C%20Santos%20SP" target="_blank" rel="noopener">Ver no mapa</a>
+        <p class="unidade-credito">Fotos e tour: Livance</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="unidade" id="unidade-ibirapuera" aria-labelledby="unidade-ibirapuera-titulo">
+    <div class="unidade-caixa">
+      <div class="unidade-topo">
+        <div>
+          <p class="postal-rotulo">São Paulo</p>
+          <h2 id="unidade-ibirapuera-titulo">Livance, Ibirapuera</h2>
+          <p class="unidade-endereco">R. Agostinho Rodrigues Filho, 550 · Vila Clementino, São Paulo</p>
+        </div>
+        <button class="unidade-fechar" type="button" data-fechar><span>Fechar</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 6.5 L17.5 17.5 M17.5 6.5 L6.5 17.5"/></svg></button>
+      </div>
+      <div class="unidade-palco">
+        <div class="unidade-galeria">
+          <ul class="unidade-fotos" tabindex="0" aria-label="Fotos da Livance Ibirapuera">
+            <li><figure><img src="assets/unidades/ibira-1-800.webp" srcset="assets/unidades/ibira-1-800.webp 800w, assets/unidades/ibira-1-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 60rem" width="1600" height="1067" alt="Recepção da pediatria, com uma árvore de brinquedo e um tapete colorido" loading="lazy" decoding="async"><figcaption>Recepção da pediatria</figcaption></figure></li>
+            <li><figure><img src="assets/unidades/ibira-2-800.webp" srcset="assets/unidades/ibira-2-800.webp 800w, assets/unidades/ibira-2-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 60rem" width="1600" height="1067" alt="Espaço de brincar na recepção da pediatria, com casinhas e mesinhas" loading="lazy" decoding="async"><figcaption>Espaço de brincar</figcaption></figure></li>
+            <li><figure><img src="assets/unidades/ibira-3-800.webp" srcset="assets/unidades/ibira-3-800.webp 800w, assets/unidades/ibira-3-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 60rem" width="1600" height="1067" alt="Consultório pediátrico com desenhos de bichos na parede" loading="lazy" decoding="async"><figcaption>Consultório pediátrico</figcaption></figure></li>
+            <li><figure><img src="assets/unidades/ibira-4-800.webp" srcset="assets/unidades/ibira-4-800.webp 800w, assets/unidades/ibira-4-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 60rem" width="1600" height="1067" alt="Sala pediátrica com parede de nuvens e janelas grandes" loading="lazy" decoding="async"><figcaption>Sala pediátrica</figcaption></figure></li>
+            <li><figure><img src="assets/unidades/ibira-5-800.webp" srcset="assets/unidades/ibira-5-800.webp 800w, assets/unidades/ibira-5-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 60rem" width="1600" height="1067" alt="Corredor da pediatria com entradas em forma de casinha" loading="lazy" decoding="async"><figcaption>Corredor da pediatria</figcaption></figure></li>
+          </ul>
+          <button class="unidade-seta unidade-ant" type="button" data-passo="-1" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.5 6 L8.5 12 L14.5 18"/></svg></button>
+          <button class="unidade-seta unidade-prox" type="button" data-passo="1" aria-label="Próxima foto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.5 6 L15.5 12 L9.5 18"/></svg></button>
+          <p class="unidade-contador"><span data-atual>1</span> de 5</p>
+        </div>
+      </div>
+      <div class="unidade-acoes">
+        <a class="botao" data-whats="em São Paulo" href="https://wa.me/5513996811279">Agendar em São Paulo <span class="seta" aria-hidden="true">→</span></a>
+        <a class="postal-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Agostinho%20Rodrigues%20Filho%2C%20550%2C%20S%C3%A3o%20Paulo%20SP" target="_blank" rel="noopener">Ver no mapa</a>
+        <p class="unidade-credito">Fotos: Livance</p>
+      </div>
+    </div>
+  </dialog>
+</main>
+
+<a class="whats-fixo botao" data-whats="uma consulta" href="https://wa.me/5513996811279">Agendar pelo WhatsApp</a>
+
+<script src="assets/atlas.js" defer></script>
+<script src="assets/caminho.js" defer></script>
+<script src="assets/unidades-insta.js" defer></script>
+</body>
+</html>

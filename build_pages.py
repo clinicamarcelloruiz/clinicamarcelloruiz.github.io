@@ -66,9 +66,21 @@ html = re.sub(
 if "%%" in html:
     raise SystemExit("sobrou token %% no HTML")
 
+# Paginas de aprovacao: ficam em docs/ ate o Dr. Marcello decidir e nao saem do
+# template. A limpeza abaixo apagava docs/ inteira, e a versao de 30/09/2026 caiu
+# do ar em 18/10 junto com uma atualizacao do site, sem ninguem perceber (o Edu so
+# descobriu em 22/12, procurando o link). Para tirar do ar: apagar a pasta.
+PRESERVAR = {"pagina_aprovacao"}
+
 # Limpa builds anteriores. ignore_errors porque em pasta sincronizada (OneDrive,
 # Drive) o sistema as vezes segura um arquivo e o rmtree falharia por isso.
-shutil.rmtree(DIST, ignore_errors=True)
+for velho in DIST.iterdir() if DIST.exists() else []:
+    if velho.name in PRESERVAR:
+        continue
+    if velho.is_dir():
+        shutil.rmtree(velho, ignore_errors=True)
+    else:
+        velho.unlink(missing_ok=True)
 (DIST / "assets").mkdir(parents=True, exist_ok=True)
 
 (DIST / "index.html").write_text(html, encoding="utf-8")
